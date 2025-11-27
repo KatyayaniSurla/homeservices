@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pro1",
+    "name": "David Miller",
+    "email": "david.miller@homeservices.com",
+    "phone": "+1 (555) 987-6543",
+    "services": ["cleaning", "gardening"],
+    "rating": 4.8,
+    "completedJobs": 142,
+    "hourlyRate": 25,
+    "availability": ["monday", "tuesday", "wednesday", "thursday", "friday"],
+    "earnings": 8500
+  },
+  {
+    "id": "pro2",
+    "name": "Jessica Thompson",
+    "email": "jessica.thompson@homeservices.com",
+    "phone": "+1 (555) 876-5432",
+    "services": ["plumbing", "electrical"],
+    "rating": 4.9,
+    "completedJobs": 98,
+    "hourlyRate": 45,
+    "availability": ["monday", "wednesday", "friday", "saturday"],
+    "earnings": 12300
+  },
+  {
+    "id": "pro3",
+    "name": "Robert Wilson",
+    "email": "robert.wilson@homeservices.com",
+    "phone": "+1 (555) 765-4321",
+    "services": ["appliance", "electrical"],
+    "rating": 4.7,
+    "completedJobs": 76,
+    "hourlyRate": 40,
+    "availability": ["tuesday", "thursday", "friday", "saturday", "sunday"],
+    "earnings": 9800
+  },
+  {
+    "id": "pro4",
+    "name": "Maria Garcia",
+    "email": "maria.garcia@homeservices.com",
+    "phone": "+1 (555) 654-3210",
+    "services": ["painting", "cleaning"],
+    "rating": 4.6,
+    "completedJobs": 89,
+    "hourlyRate": 30,
+    "availability": ["monday", "tuesday", "thursday", "friday", "saturday"],
+    "earnings": 7200
+  }
+]

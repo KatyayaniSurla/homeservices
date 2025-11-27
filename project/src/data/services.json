@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cleaning",
+    "name": "House Cleaning",
+    "description": "Professional home cleaning services including deep cleaning, regular maintenance, and post-construction cleanup",
+    "basePrice": 80,
+    "icon": "home",
+    "category": "cleaning"
+  },
+  {
+    "id": "plumbing",
+    "name": "Plumbing Services",
+    "description": "Expert plumbing repairs, installations, and maintenance including pipes, fixtures, and emergency services",
+    "basePrice": 120,
+    "icon": "wrench",
+    "category": "repair"
+  },
+  {
+    "id": "electrical",
+    "name": "Electrical Work",
+    "description": "Licensed electrical services for installations, repairs, and safety inspections",
+    "basePrice": 150,
+    "icon": "zap",
+    "category": "repair"
+  },
+  {
+    "id": "gardening",
+    "name": "Gardening & Landscaping",
+    "description": "Garden maintenance, landscaping design, lawn care, and plant installation services",
+    "basePrice": 70,
+    "icon": "leaf",
+    "category": "outdoor"
+  },
+  {
+    "id": "appliance",
+    "name": "Appliance Repair",
+    "description": "Professional repair services for washing machines, refrigerators, dishwashers, and other appliances",
+    "basePrice": 100,
+    "icon": "settings",
+    "category": "repair"
+  },
+  {
+    "id": "painting",
+    "name": "Painting Services",
+    "description": "Interior and exterior painting, wall preparation, and color consultation services",
+    "basePrice": 90,
+    "icon": "paintbrush",
+    "category": "renovation"
+  }
+]
